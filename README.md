@@ -23,4 +23,4 @@ Streaming platforms release thousands of titles. This project shows what each ca
 Power BI Desktop, Power Query
 
 ## Author
-Vaibhavi Bhilare
+Payal Khadse
